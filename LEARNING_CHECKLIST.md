@@ -10,7 +10,7 @@
 
 | Phase    | Topic                                      | Status      |
 | -------- | ------------------------------------------ | ----------- |
-| ✅ Done  | JS Fundamentals, Big O, Sorting, Searching | Complete    |
+| ✅ Done  | Big O, Sorting, Searching                  | Complete    |
 | 🔄 Now   | Phase 1 — Linear Data Structures           | Week 1 of 6 |
 | ⬜ Next  | Phase 2 — Trees                            | Weeks 7–9   |
 | ⬜ Later | Phase 3 — Graphs                           | Weeks 10–11 |
@@ -19,12 +19,6 @@
 ---
 
 ## ✅ Completed
-
-### JavaScript Fundamentals
-
-- [x] Variables & Data Types
-- [x] Functions · Arrays · Objects
-- [x] OOP · Async JavaScript
 
 ### Problem Solving Foundations
 

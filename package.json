@@ -4,23 +4,15 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "lint": "eslint '**/*.{js,jsx}' --ignore-pattern node_modules",
-    "lint:fix": "eslint '**/*.{js,jsx}' --ignore-pattern node_modules --fix",
+    "lint": "eslint '**/*.js' --ignore-pattern node_modules",
+    "lint:fix": "eslint '**/*.js' --ignore-pattern node_modules --fix",
     "format": "prettier . --write",
-    "format:check": "prettier . --check",
-    "website:dev": "npm --prefix website run dev",
-    "website:build": "npm --prefix website run build",
-    "website:preview": "npm --prefix website run preview"
+    "format:check": "prettier . --check"
   },
   "devDependencies": {
     "eslint": "^9.0.0",
     "eslint-config-prettier": "^10.1.8",
     "globals": "^15.0.0",
     "prettier": "^3.9.6"
-  },
-  "dependencies": {
-    "@fortawesome/fontawesome-svg-core": "^7.3.1",
-    "@fortawesome/free-solid-svg-icons": "^7.3.1",
-    "@fortawesome/react-fontawesome": "^3.5.0"
   }
 }

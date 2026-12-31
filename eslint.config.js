@@ -3,18 +3,12 @@ import prettier from 'eslint-config-prettier';
 
 export default [
   {
-    ignores: ['node_modules/**', 'dist/**', 'website/dist/**', 'website/src/generated/**'],
+    ignores: ['node_modules/**'],
   },
   {
     languageOptions: {
-      parserOptions: {
-        ecmaFeatures: {
-          jsx: true,
-        },
-      },
       globals: {
         ...globals.node,
-        ...globals.browser,
       },
       ecmaVersion: 2022,
       sourceType: 'module',
