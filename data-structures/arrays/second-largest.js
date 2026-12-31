@@ -1,18 +1,19 @@
 const array = [10, 10, 5];
 
-function secondLargest(array) {
+function secondLargest() {
   let largest = -Infinity;
-  let sLargest = -Infinity;
+  let secondL = -Infinity;
 
   for (let i = 0; i < array.length; i++) {
     if (array[i] > largest) {
-      sLargest = largest;
+       secondL = largest;
       largest = array[i];
-    } else if (array[i] > sLargest && array[i] !== largest) {
-      sLargest = array[i];
+    }
+    else if(array[i] > secondL && array[i] !== largest){
+        secondL = array[i];
     }
   }
-  return sLargest;
+  return secondL;
 }
 
-console.log(secondLargest(array));
+console.log(secondLargest());
