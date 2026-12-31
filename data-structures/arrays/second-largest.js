@@ -6,11 +6,10 @@ function secondLargest() {
 
   for (let i = 0; i < array.length; i++) {
     if (array[i] > largest) {
-       secondL = largest;
+      secondL = largest;
       largest = array[i];
-    }
-    else if(array[i] > secondL && array[i] !== largest){
-        secondL = array[i];
+    } else if (array[i] > secondL && array[i] !== largest) {
+      secondL = array[i];
     }
   }
   return secondL;
