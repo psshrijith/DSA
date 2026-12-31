@@ -1,4 +1,15 @@
+class Node {
+  constructor(val) {
+    this.val = val;
+    this.next = null;
+  }
+}
+
 class SingleLinkedList {
+  constructor() {
+    this.head = null;
+  }
+
   insertAtIndex(index, value) {
     const newNode = new Node(value);
 
@@ -12,9 +23,6 @@ class SingleLinkedList {
     let count = 0;
 
     while (current) {
-      current = current.next;
-      count++;
-
       if (count === index - 1) {
         const nextNode = current.next;
 
@@ -22,9 +30,16 @@ class SingleLinkedList {
         newNode.next = nextNode;
         return;
       }
+
+      current = current.next;
+      count++;
     }
   }
 }
 
 const list = new SingleLinkedList();
-console.log(list);
+list.insertAtIndex(0, 'a');
+list.insertAtIndex(1, 'b');
+list.insertAtIndex(2, 'd');
+list.insertAtIndex(2, 'c');
+console.log(JSON.stringify(list.head)); // a -> b -> c -> d

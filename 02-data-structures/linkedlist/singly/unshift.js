@@ -1,3 +1,10 @@
+class Node {
+  constructor(val) {
+    this.val = val;
+    this.next = null;
+  }
+}
+
 class SingleLinkedList {
   constructor() {
     this.head = null;
@@ -21,4 +28,5 @@ class SingleLinkedList {
 }
 
 const list = new SingleLinkedList();
-console.log(list);
+list.unshift(3).unshift(2).unshift(1);
+console.log(JSON.stringify(list.head)); // 1 -> 2 -> 3
